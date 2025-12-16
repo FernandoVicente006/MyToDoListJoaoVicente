@@ -1,0 +1,53 @@
+/* Fundo */
+.root {
+    -fx-background-color: #f0f0f0;
+}
+
+/* Título */
+.label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+}
+
+/* Botões com cores próprias */
+#btnAdd {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+#btnAdd:hover {
+    -fx-background-color: #45a049;
+}
+
+#btnRemove {
+    -fx-background-color: #f44336;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+#btnRemove:hover {
+    -fx-background-color: #d32f2f;
+}
+
+#btnComplete {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+#btnComplete:hover {
+    -fx-background-color: #1976d2;
+}
+
+#btnToggleMode {
+    -fx-background-color: #9E9E9E;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+#btnToggleMode:hover {
+    -fx-background-color: #757575;
+}
+
+/* Lista de tarefas */
+.list-cell {
+    -fx-font-size: 14px;
+    -fx-padding: 5px;
+}
